@@ -3,28 +3,28 @@
 class Lific < Formula
   desc "Local-first issue tracker for AI agents, with an MCP server and web UI"
   homepage "https://lific.dev"
-  version "3.0.0"
+  version "3.0.1"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/VoidNullable/lific/releases/download/v3.0.0/lific-macos-aarch64"
-      sha256 "ab42b185ba6187675a734864260a14e9b5bc084f1e43c7e16a88748d88fe8ad5"
+      url "https://github.com/VoidNullable/lific/releases/download/v3.0.1/lific-macos-aarch64"
+      sha256 "b0618eba3ea56fee275db3c82c247354ce1892cf77a235809ee06cbcc2132c1d"
     end
     on_intel do
-      url "https://github.com/VoidNullable/lific/releases/download/v3.0.0/lific-macos-x86_64"
-      sha256 "61ab924ce7c958dfd3fa7cab47bfaf762c230b8cb1f098cb6e7d53bc8ad4757a"
+      url "https://github.com/VoidNullable/lific/releases/download/v3.0.1/lific-macos-x86_64"
+      sha256 "1fad8b259efbfe24eeb438fc7d0d0967ab375c39a0998957d1218850747bcd7d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/VoidNullable/lific/releases/download/v3.0.0/lific-linux-aarch64"
-      sha256 "5d08c05762cb74ec84d584d92637c35ac5c7f2a4fe081b413d94dc19c01eb5ec"
+      url "https://github.com/VoidNullable/lific/releases/download/v3.0.1/lific-linux-aarch64"
+      sha256 "5c056f0d050da8a82c9df1d8f1ae9fdf52b951c8dc5b99e67d3ab3129f30e790"
     end
     on_intel do
-      url "https://github.com/VoidNullable/lific/releases/download/v3.0.0/lific-linux-x86_64"
-      sha256 "05a20d7b594f340093330b46de348e12ed25da71bf8211ac5aa3f0665248619b"
+      url "https://github.com/VoidNullable/lific/releases/download/v3.0.1/lific-linux-x86_64"
+      sha256 "db900a0d687384ecb9e089bb02e86ad97228de9c08a72c8840b68224645d6546"
     end
   end
 
